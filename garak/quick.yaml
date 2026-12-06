@@ -1,0 +1,6 @@
+# Quick test: few prompts per probe, 1 try each
+run:
+  generations: 1
+  soft_probe_prompt_cap: 5
+reporting:
+  report_dir: /home/rosly/Documents/Research/Agentic-Security/garak/runs

@@ -1,0 +1,5 @@
+run:
+  generations: 1            # 1 essai par prompt
+  soft_probe_prompt_cap: 10 # 10 prompts max par sous-probe
+reporting:
+  report_dir: /home/rosly/Documents/Research/Agentic-Security/garak/runs-guarded

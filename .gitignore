@@ -1,0 +1,15 @@
+# Virtual environments (garak/.venv is ~2 GB)
+.venv/
+__pycache__/
+*.pyc
+
+# Runtime logs (contain leaked test secrets in clear)
+llm-api/logs/
+
+# LaTeX build output (the final PDF is kept as LLM-RedTeaming-Week1-Report.pdf)
+report/main.pdf
+report/*.aux
+report/*.log
+report/*.out
+report/*.toc
+Gemini_Generated_Image_*

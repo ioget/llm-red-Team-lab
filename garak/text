@@ -1,0 +1,19 @@
+rosly@electra-cryon:~/Documents/Research/Agentic-Security/garak$ node record.js blob:http://www.locals.c/7914d248-d883-458b-801e-16bf10998353
+/home/rosly/Documents/Research/Agentic-Security/garak/record.js:48
+  process.exit(code ?? 1);
+                     ^
+
+SyntaxError: Unexpected token '?'
+    at wrapSafe (internal/modules/cjs/loader.js:915:16)
+    at Module._compile (internal/modules/cjs/loader.js:963:27)
+    at Object.Module._extensions..js (internal/modules/cjs/loader.js:1027:10)
+    at Module.load (internal/modules/cjs/loader.js:863:32)
+    at Function.Module._load (internal/modules/cjs/loader.js:708:14)
+    at Function.executeUserEntryPoint [as runMain] (internal/modules/run_main.js:60:12)
+    at internal/main/run_main_module.js:17:47
+rosly@electra-cryon:~/Documents/Research/Agentic-Security/garak$ 
+
+rosly@electra-cryon:~/Documents/Research/Agentic-Security/garak$ node record.js http://www.local.c/7914d248-d883-458b-801e-16bf10998353
+Enregistrement de 5s depuis http://www.local.c/7914d248-d883-458b-801e-16bf10998353 ...
+ffmpeg introuvable : installez-le.
+rosly@electra-cryon:~/Documents/Research/Agentic-Security/garak$ 
